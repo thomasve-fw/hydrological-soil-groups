@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Project-specific
+Data/
+*.tif
+*.aux.xml
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Virtual environment
+.venv/
+venv/
+ENV/
